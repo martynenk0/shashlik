@@ -520,6 +520,12 @@ html.js [data-reveal].is-in {
   overflow: hidden;
 }
 
+.hero__bg picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
 .hero__bg img {
   width: 100%;
   height: 100%;
@@ -2372,6 +2378,14 @@ body.dialog-open { overflow: hidden; }
   .menu-dialog__foot p { font-size: 9.5px; text-align: center; }
 
   .menu-dialog__foot .btn { width: 100%; }
+}
+
+/* вертикальный hero на портретном телефоне */
+@media (max-width: 700px) and (orientation: portrait) {
+  .hero__bg img {
+    object-fit: cover;
+    object-position: center top;
+  }
 }
 
 @media (max-width: 420px) {
