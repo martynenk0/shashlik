@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050505" />
+  <title>Балени — премиальная шашлычная на живом угле</title>
+  <meta name="description" content="«Балени» — премиальная шашлычная в Москве. Выдержанное мясо, живой уголь, дым и настоящий вкус огня. Бронирование столов онлайн." />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Балени — настоящий вкус мяса и огня" />
+  <meta property="og:description" content="Премиальная шашлычная на живом угле. Выдержанное мясо, дым и традиции." />
+  <meta property="og:image" content="img/hero.jpg" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050505'/%3E%3Ctext x='32' y='46' font-family='Arial,sans-serif' font-size='38' font-weight='bold' text-anchor='middle' fill='%23FF4500'%3E%D0%91%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="logo" href="#hero" aria-label="Балени — на главную">Ба<span class="logo__accent">Л</span>ени</a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#menu">Меню</a>
+        <a href="#about">О нас</a>
+        <a href="#philosophy">Атмосфера</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <a class="btn btn--ghost btn--sm header__cta" href="#booking">
+        Забронировать стол
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+      </a>
+
+      <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+      <a href="#menu"><span>01</span>Меню</a>
+      <a href="#about"><span>02</span>О нас</a>
+      <a href="#philosophy"><span>03</span>Атмосфера</a>
+      <a href="#booking"><span>04</span>Бронь</a>
+      <a href="#contacts"><span>05</span>Контакты</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <a class="mobile-menu__phone" href="tel:+74951234567">+7 (495) 123-45-67</a>
+      <p>Москва, ул. Примерная, 1<br>Ежедневно 12:00 — 00:00</p>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="img/sign.jpg" alt="" width="1672" height="941" fetchpriority="high" />
+      </div>
+
+      <div class="container hero__inner">
+        <h1 class="visually-hidden">Балени — премиальная шашлычная на живом угле. Москва, улица Примерная, 1.</h1>
+
+        <div class="hero__actions">
+          <a class="btn btn--fire" href="#booking">
+            Забронировать стол
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#menu">Смотреть меню</a>
+        </div>
+      </div>
+
+      <div class="container hero__foot">
+        <p class="hero__meta">Москва · ул. Примерная, 1</p>
+        <a class="hero__scroll" href="#about" aria-label="Прокрутить к разделу «О нас»">
+          <span class="mouse" aria-hidden="true"><i></i></span>
+          <span>Листайте</span>
+        </a>
+        <p class="hero__meta hero__meta--right">Ежедневно 12:00 — 00:00</p>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Живой огонь</span><i>✦</i>
+        <span>Выдержанное мясо</span><i>✦</i>
+        <span>Дым</span><i>✦</i>
+        <span>Уголь</span><i>✦</i>
+        <span>Традиции</span><i>✦</i>
+        <span>Живой огонь</span><i>✦</i>
+        <span>Выдержанное мясо</span><i>✦</i>
+        <span>Дым</span><i>✦</i>
+        <span>Уголь</span><i>✦</i>
+        <span>Традиции</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="decor decor--about" aria-hidden="true">
+        <img class="decor__item decor__item--leaf" src="img/leaf.webp" alt="" width="600" height="600" loading="lazy" data-speed="0.7" />
+        <img class="decor__item decor__item--tomato" src="img/tomato.webp" alt="" width="600" height="600" loading="lazy" data-speed="-0.85" />
+        <img class="decor__item decor__item--pepper" src="img/pepper.webp" alt="" width="700" height="700" loading="lazy" data-speed="1.1" />
+      </div>
+
+      <div class="container about__grid">
+        <div class="about__media" data-reveal>
+          <div class="frame">
+            <div class="frame__inner">
+              <img src="img/tables.jpg" alt="Тёмный зал ресторана «Балени» с живым огнём и столиками" width="809" height="420" loading="lazy" />
+            </div>
+            <span class="frame__plaque">EST. 2014</span>
+          </div>
+          <div class="about__media-caption">
+            <span>Зал «Балени»</span>
+            <span>Москва</span>
+          </div>
+        </div>
+
+        <div class="about__content">
+          <p class="eyebrow" data-reveal>О нас</p>
+          <h2 class="h2" data-reveal style="--delay:.05s">Место, где<br>собираются свои</h2>
+          <div class="about__text" data-reveal style="--delay:.1s">
+            <p>«Балени» — это тёмный зал, тёплый свет, запах дыма и мясо, которое умеет ждать. Мы выдерживаем его сами, режем при вас и готовим на живом угле — так, как это делали наши деды.</p>
+            <p>Сюда приходят не поесть. Сюда приходят за вечером, который хочется повторить.</p>
+          </div>
+
+          <dl class="stats" data-reveal style="--delay:.15s">
+            <div class="stats__item">
+              <dt>21 день</dt>
+              <dd>выдерживаем мясо</dd>
+            </div>
+            <div class="stats__item">
+              <dt>800 °C</dt>
+              <dd>жар живого угля</dd>
+            </div>
+            <div class="stats__item">
+              <dt>0 газа</dt>
+              <dd>только огонь и дым</dd>
+            </div>
+          </dl>
+
+          <a class="link-arrow" href="#philosophy" data-reveal style="--delay:.2s">
+            О нашем ресторане
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="section menu" id="menu">
+      <div class="decor decor--menu" aria-hidden="true">
+        <img class="decor__item decor__item--tomato" src="img/tomato.webp" alt="" width="600" height="600" loading="lazy" data-speed="0.75" />
+        <img class="decor__item decor__item--leaf" src="img/leaf.webp" alt="" width="600" height="600" loading="lazy" data-speed="-0.9" />
+        <img class="decor__item decor__item--skewer" src="img/skewer.webp" alt="" width="700" height="700" loading="lazy" data-speed="1.15" />
+      </div>
+
+      <div class="container">
+        <div class="menu__head">
+          <div>
+            <p class="eyebrow" data-reveal>Меню</p>
+            <h2 class="h2" data-reveal style="--delay:.05s">Блюда, которые<br>хочется повторить</h2>
+          </div>
+          <p class="menu__lead" data-reveal style="--delay:.1s">Шашлык на углях, стейки и овощи с дымком. Всё — с огня, всё — сразу.</p>
+        </div>
+
+        <div class="menu__grid">
+          <article class="card" data-reveal>
+            <div class="card__media">
+              <img src="img/shashlik.jpg" alt="Шашлык из баранины на шампуре с зеленью и дымом" width="700" height="441" loading="lazy" style="object-position: 62% 50%" />
+              <span class="card__badge">Хит</span>
+              <span class="card__num">01</span>
+            </div>
+            <div class="card__body">
+              <div class="card__top">
+                <h3 class="card__name">Шашлык из баранины</h3>
+                <p class="card__price">890 <span>₽</span></p>
+              </div>
+              <p class="card__desc">Выдержанная корейка, лук, гранат, зира</p>
+            </div>
+          </article>
+
+          <article class="card" data-reveal style="--delay:.08s">
+            <div class="card__media">
+              <img src="img/steak.jpg" alt="Стейк рибай на углях с розмарином и печёным томатом" width="809" height="421" loading="lazy" />
+              <span class="card__num">02</span>
+            </div>
+            <div class="card__body">
+              <div class="card__top">
+                <h3 class="card__name">Стейк «Рибай»</h3>
+                <p class="card__price">2 490 <span>₽</span></p>
+              </div>
+              <p class="card__desc">Мраморная говядина, розмарин, чеснок, соль</p>
+            </div>
+          </article>
+
+          <article class="card" data-reveal style="--delay:.16s">
+            <div class="card__media">
+              <img src="img/hero.jpg" alt="Рёбра на решётке над живым огнём" width="809" height="490" loading="lazy" />
+              <span class="card__num">03</span>
+            </div>
+            <div class="card__body">
+              <div class="card__top">
+                <h3 class="card__name">Рёбра на решётке</h3>
+                <p class="card__price">1 190 <span>₽</span></p>
+              </div>
+              <p class="card__desc">Ягнёнок, медово-горчичная глазурь, перец</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="menu__foot" data-reveal>
+          <button class="btn btn--ghost" type="button" data-menu-open aria-haspopup="dialog">
+            Смотреть всё меню
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+          </button>
+          <p>Полное меню — с рыбой, овощами и десертами — отдаём в зале.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PHILOSOPHY -->
+    <section class="philosophy" id="philosophy">
+      <div class="philosophy__bg" aria-hidden="true">
+        <img src="img/hero.jpg" alt="" width="809" height="490" loading="lazy" />
+      </div>
+      <div class="philosophy__veil" aria-hidden="true"></div>
+
+      <div class="container philosophy__inner">
+        <p class="eyebrow" data-reveal>Философия</p>
+        <h2 class="h2 h2--xl" data-reveal style="--delay:.05s">Мы не готовим.<br>Мы создаём ритуал.</h2>
+        <p class="philosophy__text" data-reveal style="--delay:.1s">Сухой уголь, живой огонь и время. Никаких ускорителей и «быстро». Мясо нанизываем на стальные шампуры, ставим над жаром и ждём, пока капли жира не зашипят на углях. Это не технология — это ритуал.</p>
+
+        <div class="pillars">
+          <div class="pillar" data-reveal style="--delay:.12s">
+            <span class="pillar__num">01</span>
+            <h3>Живой огонь</h3>
+            <p>Готовим только на угле. Газ и духовки — не про нас.</p>
+          </div>
+          <div class="pillar" data-reveal style="--delay:.18s">
+            <span class="pillar__num">02</span>
+            <h3>Время</h3>
+            <p>Не ускоряем. Мясо доходит до нужной минуты само.</p>
+          </div>
+          <div class="pillar" data-reveal style="--delay:.24s">
+            <span class="pillar__num">03</span>
+            <h3>Традиции</h3>
+            <p>Подаём на шампуре, режем при вас и не спешим.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="section booking" id="booking">
+      <div class="decor decor--booking" aria-hidden="true">
+        <img class="decor__item decor__item--leaf" src="img/leaf.webp" alt="" width="600" height="600" loading="lazy" data-speed="0.65" />
+        <img class="decor__item decor__item--tomato" src="img/tomato.webp" alt="" width="600" height="600" loading="lazy" data-speed="-0.8" />
+      </div>
+
+      <div class="container">
+        <div class="booking__grid">
+          <div class="booking__content">
+            <p class="eyebrow" data-reveal>Бронь</p>
+            <h2 class="h2" data-reveal style="--delay:.05s">Забронируйте<br>стол у огня</h2>
+            <p class="booking__lead" data-reveal style="--delay:.1s">Оставьте заявку — перезвоним в течение 15 минут и подтвердим бронь. Для компаний от 8 человек есть отдельный зал.</p>
+
+            <form class="booking__form" id="bookingForm" novalidate data-reveal style="--delay:.15s">
+              <div class="field">
+                <label for="name">Имя</label>
+                <input id="name" name="name" type="text" placeholder="Как к вам обращаться" autocomplete="name" required minlength="2" />
+              </div>
+              <div class="field">
+                <label for="phone">Телефон</label>
+                <input id="phone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel" required />
+              </div>
+              <div class="field">
+                <label for="date">Дата</label>
+                <input id="date" name="date" type="date" required />
+              </div>
+              <div class="field">
+                <label for="time">Время</label>
+                <select id="time" name="time">
+                  <option value="12:00">12:00</option>
+                  <option value="13:00">13:00</option>
+                  <option value="14:00">14:00</option>
+                  <option value="15:00">15:00</option>
+                  <option value="16:00">16:00</option>
+                  <option value="17:00">17:00</option>
+                  <option value="18:00">18:00</option>
+                  <option value="19:00" selected>19:00</option>
+                  <option value="20:00">20:00</option>
+                  <option value="21:00">21:00</option>
+                  <option value="22:00">22:00</option>
+                  <option value="23:00">23:00</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="guests">Гостей</label>
+                <select id="guests" name="guests">
+                  <option value="1">1 гость</option>
+                  <option value="2" selected>2 гостя</option>
+                  <option value="3">3 гостя</option>
+                  <option value="4">4 гостя</option>
+                  <option value="5">5 гостей</option>
+                  <option value="6">6 гостей</option>
+                  <option value="8">8 гостей</option>
+                  <option value="10">10+ гостей</option>
+                </select>
+              </div>
+              <button class="btn btn--fire booking__submit" type="submit">
+                Забронировать
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+              </button>
+              <p class="booking__note">Нажимая кнопку, вы соглашаетесь с <a href="#contacts">политикой обработки данных</a>.</p>
+              <p class="booking__success" id="bookingSuccess" role="status" hidden>Спасибо! Заявка принята — мы перезвоним в течение 15 минут.</p>
+            </form>
+          </div>
+
+          <aside class="booking__aside" data-reveal style="--delay:.1s">
+            <div class="contact-card">
+              <p class="contact-card__title">Контакты</p>
+
+              <div class="contact-row">
+                <span class="contact-row__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+                </span>
+                <div>
+                  <p class="contact-row__label">Адрес</p>
+                  <p class="contact-row__value">Москва, ул. Примерная, 1</p>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-row__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3h2.2l1.2 4-2 1.3a12.8 12.8 0 0 0 6.8 6.8l1.3-2 4 1.2v2.2A2.5 2.5 0 0 1 17.5 19 15.5 15.5 0 0 1 5 6.5 2.5 2.5 0 0 1 6.5 3Z"/></svg>
+                </span>
+                <div>
+                  <p class="contact-row__label">Телефон</p>
+                  <a class="contact-row__value" href="tel:+74951234567">+7 (495) 123-45-67</a>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-row__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+                </span>
+                <div>
+                  <p class="contact-row__label">Часы</p>
+                  <p class="contact-row__value">Ежедневно 12:00 — 00:00</p>
+                </div>
+              </div>
+
+              <div class="contact-card__socials">
+                <a href="https://t.me/" target="_blank" rel="noopener" aria-label="Балени в Telegram">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.9 19c-.2 1-.8 1.3-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.6-.2L7.5 12.9l-4.4-1.4c-1-.3-1-1 .2-1.4L20.5 3c.8-.3 1.5.2 1.4 1.3Z"/></svg>
+                </a>
+                <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Балени в Instagram">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+                </a>
+                <a href="https://vk.com/" target="_blank" rel="noopener" aria-label="Балени во ВКонтакте">
+                  <span class="socials__vk">VK</span>
+                </a>
+              </div>
+            </div>
+
+            <p class="booking__aside-note">Живой огонь внутри. Дым — часть впечатления.<br>Одежда может им пахнуть.</p>
+          </aside>
+        </div>
+
+        <div class="map" data-reveal>
+          <div class="map__inner">
+            <iframe
+              title="Балени на карте — Москва, ул. Примерная, 1"
+              src="https://yandex.ru/map-widget/v1/?ll=37.617700%2C55.755800&amp;z=15&amp;pt=37.6177%2C55.7558%2Cpm2rdm"
+              width="100%" height="100%" frameborder="0" loading="lazy" allowfullscreen></iframe>
+          </div>
+          <div class="map__bar">
+            <div>
+              <p class="map__label">Как добраться</p>
+              <p class="map__value">Москва, ул. Примерная, 1 · 5 минут от метро</p>
+            </div>
+            <a class="btn btn--ghost btn--sm" href="https://yandex.ru/maps/?ll=37.617700%2C55.755800&amp;z=16&amp;text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%BD%D0%B0%D1%8F%2C%201" target="_blank" rel="noopener">
+              Открыть в Яндекс.Картах
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FULL MENU DIALOG -->
+  <dialog class="menu-dialog" id="menuDialog" aria-labelledby="menuDialogTitle">
+    <div class="menu-dialog__shell">
+      <div class="menu-dialog__accent" aria-hidden="true">
+        <img src="img/tomato.webp" alt="" width="600" height="600" />
+        <img src="img/leaf.webp" alt="" width="600" height="600" />
+      </div>
+
+      <aside class="menu-dialog__rail">
+        <p class="menu-dialog__eyebrow">Меню · Балени</p>
+        <h2 class="menu-dialog__title" id="menuDialogTitle">Всё,<br>что с огня</h2>
+        <p class="menu-dialog__lead">Шашлык, стейки и овощи с дымком. Готовим на живом угле и подаём сразу.</p>
+
+        <div class="menu-tabs" role="tablist" aria-label="Категории меню">
+          <button class="menu-tab is-active" type="button" role="tab" id="tab-grill" aria-selected="true" aria-controls="panel-grill" tabindex="0" data-menu-tab="grill">
+            <span class="menu-tab__index">01</span>
+            <span class="menu-tab__label">Шашлык и мангал</span>
+            <span class="menu-tab__count">6</span>
+          </button>
+          <button class="menu-tab" type="button" role="tab" id="tab-veg" aria-selected="false" aria-controls="panel-veg" tabindex="-1" data-menu-tab="veg">
+            <span class="menu-tab__index">02</span>
+            <span class="menu-tab__label">Овощи и гарниры</span>
+            <span class="menu-tab__count">5</span>
+          </button>
+          <button class="menu-tab" type="button" role="tab" id="tab-drinks" aria-selected="false" aria-controls="panel-drinks" tabindex="-1" data-menu-tab="drinks">
+            <span class="menu-tab__index">03</span>
+            <span class="menu-tab__label">Напитки</span>
+            <span class="menu-tab__count">4</span>
+          </button>
+        </div>
+
+        <div class="menu-dialog__rail-foot">
+          <span>Живой огонь</span>
+          <span>EST. 2014</span>
+        </div>
+      </aside>
+
+      <div class="menu-dialog__content">
+        <button class="menu-dialog__close" type="button" data-menu-close aria-label="Закрыть меню">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+
+        <div class="menu-dialog__scroll">
+          <div class="menu-panels">
+            <section class="menu-panel is-active" id="panel-grill" role="tabpanel" aria-labelledby="tab-grill" data-menu-panel="grill">
+              <div class="menu-panel__head">
+                <h3 class="menu-panel__title">Шашлык и мангал</h3>
+                <p class="menu-panel__note">6 позиций · с живого угля</p>
+              </div>
+              <ul class="menu-list">
+                <li class="menu-item">
+                  <div class="menu-item__row">
+                    <span class="menu-item__name">Шашлык из баранины <span class="menu-item__tag">хит</span></span>
+                    <span class="menu-item__dots" aria-hidden="true"></span>
+                  </div>
+                  <span class="menu-item__price">890 <i>₽</i></span>
+                  <p class="menu-item__desc">Выдержанная корейка, лук, гранат, зира</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item__row">
+                    <span class="menu-item__name">Шашлык из телятины</span>
+                    <span class="menu-item__dots" aria-hidden="true"></span>
+                  </div>
+                  <span class="menu-item__price">790 <i>₽</i></span>
+                  <p class="menu-item__desc">Телячья шейка, чеснок, тимьян</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item__row">
+                    <span class="menu-item__name">Люля-кебаб</span>
+                    <span class="menu-item__dots" aria-hidden="true"></span>
+                  </div>
+                  <span class="menu-item__price">690 <i>₽</i></span>
+                  <p class="menu-item__desc">Рубленая баранина, лук, зира</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item__row">
+                    <span class="menu-item__name">Рёбра ягнёнка</span>
+                    <span class="menu-item__dots" aria-hidden="true"></span>
+                  </div>
+                  <span class="menu-item__price">1 190 <i>₽</i></span>
+                  <p class="menu-item__desc">Медово-горчичная глазурь, чёрный перец</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item__row">
+                    <span class="menu-item__name">Стейк «Рибай» <span class="menu-item__tag menu-item__tag--gold">шеф</span></span>
+                    <span class="menu-item__dots" aria-hidden="true"></span>
+                  </div>
+                  <span class="menu-item__price">2 490 <i>₽</i></span>
+                  <p class="menu-item__desc">Мраморная говядина, розмарин, чеснок, соль</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item__row">
+                    <span class="menu-item__name">Курица на углях</span>
+                    <span class="menu-item__dots" aria-hidden="true"></span>
+                  </div>
+                  <span class="menu-item__price">590 <i>₽</i></span>
+                  <p class="menu-item__desc">Маринад на кефире, паприка, чеснок</p>
+                </li>
+              </ul>
+            </section>
+
+            <section class="menu-panel" id="panel-veg" role="tabpanel" aria-labelledby="tab-veg" data-menu-panel="veg" hidden>
+              <div class="menu-panel__head">
+                <h3 class="menu-panel__title">Овощи и гарниры</h3>
+                <p class="menu-panel__note">5 позиций · с дымком</p>
+              </div>
+              <ul class="menu-list">
+                <li class="menu-item">
+                  <div class="menu-item__row">
+                    <span class="menu-item__name">Овощи на мангале</span>
+                    <span class="menu-item__dots" aria-hidden="true"></span>
+                  </div>
+                  <span class="menu-item__price">490 <i>₽</i></span>
+                  <p class="menu-item__desc">Баклажан, перец, томат, зира</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item__row">
+                    <span class="menu-item__name">Печёный картофель с дымком</span>
+                    <span class="menu-item__dots" aria-hidden="true"></span>
+                  </div>
+                  <span class="menu-item__price">290 <i>₽</i></span>
+                  <p class="menu-item__desc">Розмарин, чеснок, морская соль</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item__row">
+                    <span class="menu-item__name">Лаваш на углях</span>
+                    <span class="menu-item__dots" aria-hidden="true"></span>
+                  </div>
+                  <span class="menu-item__price">150 <i>₽</i></span>
+                  <p class="menu-item__desc">Тонкий лаваш, зелёное масло</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item__row">
+                    <span class="menu-item__name">Салат «Балени»</span>
+                    <span class="menu-item__dots" aria-hidden="true"></span>
+                  </div>
+                  <span class="menu-item__price">450 <i>₽</i></span>
+                  <p class="menu-item__desc">Лист салата, томат, гранат, орех</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item__row">
+                    <span class="menu-item__name">Грибы на решётке</span>
+                    <span class="menu-item__dots" aria-hidden="true"></span>
+                  </div>
+                  <span class="menu-item__price">390 <i>₽</i></span>
+                  <p class="menu-item__desc">Шампиньоны, чеснок, тимьян</p>
+                </li>
+              </ul>
+            </section>
+
+            <section class="menu-panel" id="panel-drinks" role="tabpanel" aria-labelledby="tab-drinks" data-menu-panel="drinks" hidden>
+              <div class="menu-panel__head">
+                <h3 class="menu-panel__title">Напитки</h3>
+                <p class="menu-panel__note">4 позиции · к мясу</p>
+              </div>
+              <ul class="menu-list">
+                <li class="menu-item">
+                  <div class="menu-item__row">
+                    <span class="menu-item__name">Чай с чабрецом</span>
+                    <span class="menu-item__dots" aria-hidden="true"></span>
+                  </div>
+                  <span class="menu-item__price">290 <i>₽</i></span>
+                  <p class="menu-item__desc">Чёрный чай, чабрец, мёд</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item__row">
+                    <span class="menu-item__name">Морс из граната</span>
+                    <span class="menu-item__dots" aria-hidden="true"></span>
+                  </div>
+                  <span class="menu-item__price">240 <i>₽</i></span>
+                  <p class="menu-item__desc">Гранат, клюква, мята</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item__row">
+                    <span class="menu-item__name">Айран</span>
+                    <span class="menu-item__dots" aria-hidden="true"></span>
+                  </div>
+                  <span class="menu-item__price">190 <i>₽</i></span>
+                  <p class="menu-item__desc">Кисломолочный, соль, зелень</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item__row">
+                    <span class="menu-item__name">Домашний лимонад <span class="menu-item__tag menu-item__tag--gold">новое</span></span>
+                    <span class="menu-item__dots" aria-hidden="true"></span>
+                  </div>
+                  <span class="menu-item__price">260 <i>₽</i></span>
+                  <p class="menu-item__desc">Лимон, мята, тростниковый сироп</p>
+                </li>
+              </ul>
+            </section>
+          </div>
+        </div>
+
+        <div class="menu-dialog__foot">
+          <p>Цены указаны в рублях. Полное меню — в зале.</p>
+          <a class="btn btn--fire btn--sm" href="#booking" data-menu-close>
+            Забронировать стол
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contacts">
+    <span class="footer__ghost" aria-hidden="true">Балени</span>
+    <div class="container footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="logo logo--footer" href="#hero">Ба<span class="logo__accent">Л</span>ени</a>
+          <p>Настоящий вкус мяса и огня.<br>Москва · с 2014 года.</p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Навигация в подвале">
+          <a href="#menu">Меню</a>
+          <a href="#about">О нас</a>
+          <a href="#philosophy">Атмосфера</a>
+          <a href="#booking">Бронь</a>
+        </nav>
+
+        <div class="footer__contacts">
+          <a class="footer__phone" href="tel:+74951234567">+7 (495) 123-45-67</a>
+          <p>Москва, ул. Примерная, 1</p>
+          <p>Ежедневно 12:00 — 00:00</p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> «Балени». Все права защищены.</span>
+        <a href="#contacts">Политика конфиденциальности</a>
+        <span class="footer__made">Сделано с огнём <i aria-hidden="true">✦</i></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.documentElement.classList.add('js');
+
+    (function () {
+      'use strict';
+
+      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /* ---------- Header state ---------- */
+      var header = document.getElementById('header');
+      var lastScroll = 0;
+
+      function onScroll() {
+        var y = window.scrollY || window.pageYOffset;
+        header.classList.toggle('is-scrolled', y > 40);
+        header.classList.toggle('is-hidden', y > 500 && y > lastScroll);
+        lastScroll = y;
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      /* ---------- Mobile menu ---------- */
+      var burger = document.getElementById('burger');
+      var mobileMenu = document.getElementById('mobileMenu');
+      var mobileLinks = mobileMenu.querySelectorAll('a');
+
+      function setMenu(open) {
+        document.body.classList.toggle('menu-open', open);
+        burger.setAttribute('aria-expanded', String(open));
+        burger.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+        mobileMenu.setAttribute('aria-hidden', String(!open));
+      }
+
+      burger.addEventListener('click', function () {
+        setMenu(!document.body.classList.contains('menu-open'));
+      });
+
+      mobileLinks.forEach(function (link) {
+        link.addEventListener('click', function () { setMenu(false); });
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') setMenu(false);
+      });
+
+      /* ---------- Full menu dialog ---------- */
+      var menuDialog = document.getElementById('menuDialog');
+      var menuOpenBtn = document.querySelector('[data-menu-open]');
+      var menuScroll = menuDialog ? menuDialog.querySelector('.menu-dialog__scroll') : null;
+
+      if (menuDialog && menuOpenBtn && typeof menuDialog.showModal === 'function') {
+        menuOpenBtn.addEventListener('click', function () {
+          menuDialog.showModal();
+          document.body.classList.add('dialog-open');
+          if (menuScroll) menuScroll.scrollTop = 0;
+        });
+
+        menuDialog.addEventListener('close', function () {
+          document.body.classList.remove('dialog-open');
+        });
+
+        menuDialog.addEventListener('click', function (e) {
+          if (e.target === menuDialog) menuDialog.close();
+        });
+
+        menuDialog.querySelectorAll('[data-menu-close]').forEach(function (el) {
+          el.addEventListener('click', function () {
+            if (menuDialog.open) menuDialog.close();
+          });
+        });
+      }
+
+      /* ---------- Menu tabs ---------- */
+      var menuTabs = menuDialog
+        ? Array.prototype.slice.call(menuDialog.querySelectorAll('[data-menu-tab]'))
+        : [];
+      var menuPanels = menuDialog
+        ? Array.prototype.slice.call(menuDialog.querySelectorAll('[data-menu-panel]'))
+        : [];
+
+      function activateMenuTab(tab, moveFocus) {
+        if (!tab) return;
+        var key = tab.getAttribute('data-menu-tab');
+
+        menuTabs.forEach(function (item) {
+          var active = item === tab;
+          item.classList.toggle('is-active', active);
+          item.setAttribute('aria-selected', String(active));
+          item.setAttribute('tabindex', active ? '0' : '-1');
+        });
+
+        menuPanels.forEach(function (panel) {
+          var active = panel.getAttribute('data-menu-panel') === key;
+          panel.classList.toggle('is-active', active);
+          panel.hidden = !active;
+        });
+
+        if (menuScroll) menuScroll.scrollTop = 0;
+        if (moveFocus) tab.focus();
+      }
+
+      menuTabs.forEach(function (tab, index) {
+        tab.addEventListener('click', function () {
+          activateMenuTab(tab, false);
+        });
+
+        tab.addEventListener('keydown', function (e) {
+          var next = null;
+
+          if (e.key === 'ArrowDown' || e.key === 'ArrowRight') {
+            next = menuTabs[(index + 1) % menuTabs.length];
+          } else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') {
+            next = menuTabs[(index - 1 + menuTabs.length) % menuTabs.length];
+          } else if (e.key === 'Home') {
+            next = menuTabs[0];
+          } else if (e.key === 'End') {
+            next = menuTabs[menuTabs.length - 1];
+          }
+
+          if (next) {
+            e.preventDefault();
+            activateMenuTab(next, true);
+          }
+        });
+      });
+
+      /* ---------- Decor parallax ---------- */
+      var decorItems = Array.prototype.slice.call(
+        document.querySelectorAll('.decor__item[data-speed]')
+      );
+
+      if (decorItems.length && !reduceMotion) {
+        var decorQueued = false;
+
+        function updateDecor() {
+          decorQueued = false;
+          var vh = window.innerHeight || document.documentElement.clientHeight;
+
+          decorItems.forEach(function (el) {
+            var host = el.closest('.section') || el.parentElement;
+            var rect = host.getBoundingClientRect();
+            var center = rect.top + rect.height / 2 - vh / 2;
+            var delta = center / vh;
+            var speed = parseFloat(el.getAttribute('data-speed')) || 0;
+            var offset = Math.max(-72, Math.min(72, delta * speed * 110));
+            el.style.setProperty('--parallax-y', offset.toFixed(1) + 'px');
+          });
+        }
+
+        function queueDecor() {
+          if (!decorQueued) {
+            decorQueued = true;
+            window.requestAnimationFrame(updateDecor);
+          }
+        }
+
+        window.addEventListener('scroll', queueDecor, { passive: true });
+        window.addEventListener('resize', queueDecor, { passive: true });
+        updateDecor();
+      }
+
+      /* ---------- Reveal on scroll ---------- */
+      var revealItems = document.querySelectorAll('[data-reveal]');
+
+      if ('IntersectionObserver' in window && !reduceMotion) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-in');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+
+        revealItems.forEach(function (el) { io.observe(el); });
+      } else {
+        revealItems.forEach(function (el) { el.classList.add('is-in'); });
+      }
+
+      /* ---------- Active nav link ---------- */
+      var sections = ['menu', 'about', 'philosophy', 'booking', 'contacts'];
+      var navLinks = document.querySelectorAll('.nav a');
+
+      if ('IntersectionObserver' in window) {
+        var navIO = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            navLinks.forEach(function (link) {
+              link.classList.toggle('is-active', link.getAttribute('href') === '#' + entry.target.id);
+            });
+          });
+        }, { rootMargin: '-45% 0px -50% 0px' });
+
+        sections.forEach(function (id) {
+          var el = document.getElementById(id);
+          if (el) navIO.observe(el);
+        });
+      }
+
+      /* ---------- Phone mask ---------- */
+      var phone = document.getElementById('phone');
+
+      function formatPhone(value) {
+        var digits = value.replace(/\D/g, '');
+        if (digits[0] === '8') digits = '7' + digits.slice(1);
+        if (digits[0] !== '7') digits = '7' + digits;
+        digits = digits.slice(0, 11);
+
+        var out = '+7';
+        if (digits.length > 1) out += ' (' + digits.slice(1, 4);
+        if (digits.length >= 4) out += ') ' + digits.slice(4, 7);
+        if (digits.length >= 7) out += '-' + digits.slice(7, 9);
+        if (digits.length >= 9) out += '-' + digits.slice(9, 11);
+        return out;
+      }
+
+      phone.addEventListener('input', function () {
+        phone.value = formatPhone(phone.value);
+      });
+
+      phone.addEventListener('focus', function () {
+        if (!phone.value) phone.value = '+7 (';
+      });
+
+      phone.addEventListener('blur', function () {
+        if (phone.value === '+7 (' || phone.value === '+7') phone.value = '';
+      });
+
+      /* ---------- Date min = today ---------- */
+      var date = document.getElementById('date');
+      var today = new Date();
+      var yyyy = today.getFullYear();
+      var mm = String(today.getMonth() + 1).padStart(2, '0');
+      var dd = String(today.getDate()).padStart(2, '0');
+      date.min = yyyy + '-' + mm + '-' + dd;
+
+      /* ---------- Booking form ---------- */
+      var form = document.getElementById('bookingForm');
+      var success = document.getElementById('bookingSuccess');
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        var name = document.getElementById('name');
+        var validName = name.value.trim().length >= 2;
+        var validPhone = phone.value.replace(/\D/g, '').length === 11;
+        var validDate = !!date.value;
+
+        name.classList.toggle('is-invalid', !validName);
+        phone.classList.toggle('is-invalid', !validPhone);
+        date.classList.toggle('is-invalid', !validDate);
+
+        if (!validName) return name.focus();
+        if (!validPhone) return phone.focus();
+        if (!validDate) return date.focus();
+
+        success.hidden = false;
+        form.reset();
+        phone.value = '';
+        setTimeout(function () { success.hidden = true; }, 9000);
+      });
+
+      ['name', 'phone', 'date'].forEach(function (id) {
+        var el = document.getElementById(id);
+        el.addEventListener('input', function () { el.classList.remove('is-invalid'); });
+      });
+
+      /* ---------- Year ---------- */
+      document.getElementById('year').textContent = String(new Date().getFullYear());
+    })();
+  </script>
+</body>
+</html>
